@@ -4,7 +4,7 @@ The client does not want me to spend much time with the design. All the designs 
 
 ## Login Form
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image1.png)
+![Image](../blob/main/images/image1.png)
 
 Depending on the role it will automatically log you on to your respective tools.
 
@@ -16,7 +16,7 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 
 ## Dashboard
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image2.png)
+![Image](../blob/main/images/image2.png)
 
 ### Function:
 
@@ -27,11 +27,11 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 - This will also show you the chart of sales in a yearly basis.
 - You will get a notification if the product needs to be re stocked which will show at the bottom right of your screen and this is the sample:
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image3.png)
+![Image](../blob/main/images/image3.png)
 
 ## Vendor
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image4.png)
+![Image](../blob/main/images/image4.png)
 
 ### Function:
 
@@ -42,7 +42,7 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 
 ## Manage Product
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image5.png)
+![Image](../blob/main/images/image5.png)
 
 ### Function:
 
@@ -52,7 +52,7 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 
 ## Stock Entry
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image6.png)
+![Image](../blob/main/images/image6.png)
 
 ### Function:
 
@@ -62,7 +62,7 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 
 ## Stock History
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image7.png)
+![Image](../blob/main/images/image7.png)
 
 ### Function:
 
@@ -72,7 +72,7 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 
 ## Stock Adjustment
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image8.png)
+![Image](../blob/main/images/image8.png)
 
 ### Function:
 
@@ -82,7 +82,7 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 
 ## Records
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image9.png)
+![Image](../blob/main/images/image9.png)
 
 ### Function:
 
@@ -90,7 +90,7 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 
 ## Sales History
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image10.png)
+![Image](../blob/main/images/image10.png)
 
 ### Function
 
@@ -100,7 +100,7 @@ Admin and Super Admin access are all the same except that Super Admin is the onl
 
 ## Inventory
 
-![Image](https://github.com/RaymartDev/POS/tree/main/images/image11.png)
+![Image](../blob/main/images/image11.png)
 
 ### Note:
 
