@@ -4,7 +4,7 @@ The client does not want me to spend much time with the design. All the designs 
 
 ## Login Form
 
-![Image](../../blob/main/images/image1.png)
+![Image](../blob/main/assets/images/image1.png)
 
 Depending on the role it will automatically log you on to your respective tools.
 
